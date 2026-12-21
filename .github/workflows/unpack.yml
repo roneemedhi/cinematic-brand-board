@@ -12,8 +12,12 @@ jobs:
           ls ./*.zip >/dev/null 2>&1 || exit 0
           mkdir -p __unpack
           unzip -o ./*.zip -d __unpack
-          if [ -f __unpack/index.html ]; then cp -a __unpack/. .; else inner=$(find __unpack -mindepth 1 -maxdepth 1 -type d | head -n 1); test -f "$inner/index.html"; cp -a "$inner"/. .; fi
-          rm -rf __unpack ./*.zip .github/workflows/unpack.yml
+          src=__unpack
+          if [ ! -f __unpack/index.html ]; then src=$(find __unpack -mindepth 1 -maxdepth 1 -type d | head -n 1); fi
+          test -f "$src/index.html"
+          cp -a "$src"/. .
+          if [ -f .github/workflows/ci.yml ]; then cp .github/workflows/ci.yml ci-workflow.txt; rm .github/workflows/ci.yml; fi
+          rm -rf __unpack ./*.zip
           test -f index.html && test -f README.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
