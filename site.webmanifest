@@ -1,0 +1,16 @@
+{
+ "name": "Cinematic Brand Board",
+ "short_name": "Cinematic Brand Board",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#10182B",
+ "theme_color": "#10182B",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
