@@ -2,8 +2,8 @@
 
 Plan cinematic AI campaigns shot by shot.
 
-## Live Production App
-https://brandboard.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://brandboard.productbyronee.me/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Creators and small brands. AI video prompts are random, no storyboard, asset or approval plan.
