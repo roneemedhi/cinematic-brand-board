@@ -7,6 +7,8 @@ Plan cinematic AI brand campaigns shot by shot, with format, duration and produc
 
 ![Cinematic Brand Board planning dashboard with shot-by-shot campaign board](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 Plan cinematic AI brand campaigns shot by shot, with format, duration and production guidance.
