@@ -7,10 +7,10 @@
 <meta property="og:title" content="Cinematic Brand Board"><meta property="og:description" content="Plan cinematic AI campaigns shot by shot">
 <meta property="og:type" content="website"><meta property="og:url" content="https://brandboard.productbyronee.me/">
 <meta property="og:image" content="https://brandboard.productbyronee.me/og.svg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#10182B"><link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/archetype.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#10182B"><script src="theme.js"></script><link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/archetype.css">
 <script src="https://auth.productbyronee.me/admin-check.js" defer></script>
 </head>
-<body class="arch-filmstrip" v2-cinematic-brand-board">
+<body class="arch-filmstrip v2-cinematic-brand-board">
 <a class="skip-link" href="#dashboard">Skip to dashboard</a>
 <div id="offline-banner" class="offline-banner" role="status" hidden>You are offline. The dashboard keeps working with your on-device data.</div>
 <div id="app-error" class="app-error" role="alert" hidden></div>
@@ -22,7 +22,7 @@
 <div class="controls">
 <label class="muted" for="lang">Language</label>
 <select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="es">Español</option></select>
-<button class="btn" id="theme" type="button">Dark / light</button>
+<button class="btn theme-toggle" id="theme" type="button" aria-pressed="false" aria-label="Switch to dark theme">Dark</button>
 <span class="badge" id="admin-badge" hidden>Admin</span>
 </div></div></header>
 <main class="wrap">
@@ -33,19 +33,19 @@
 <h1>Plan cinematic AI campaigns shot by shot</h1><p class="lede">AI video prompts are random, no storyboard, asset or approval plan. Build a shot list, prompt pack and approval board before generating.</p>
 <p class="muted">For Creators and small brands. Inputs: Format, Number of shots, Duration seconds, Brand clarity, Assets ready, Generation budget.</p>
 <div class="actions"><a class="btn primary" href="#dashboard">Open dashboard</a><a class="btn" href="#atlas">Explore 710 AI terms</a></div>
-<div id="chips" aria-label="Contextual AI concepts" style="margin-top:14px"></div></div>
+<div id="chips" aria-label="Contextual AI concepts" class="mt14"></div></div>
 <div class="heroart" aria-hidden="true"><canvas id="hero-canvas"></canvas><div class="score"><span data-i18n="verdict">Verdict</span><b id="score">–</b><span id="verdict">Loading</span></div></div>
 </section>
 <section id="dashboard" class="grid" aria-label="Dashboard">
 <div class="card span4"><h2>Your inputs</h2><div id="fields"></div>
 <div class="actions"><button class="btn" id="sample" type="button" data-i18n="sample">Load sample</button><button class="btn" id="reset" type="button" data-i18n="reset">Reset</button></div>
-<p class="muted">State saves on this device only. No data leaves your browser.</p></div>
+<p class="muted">State saves on this device only. No data leaves your browser. Shots are limited to 3 to 30, duration to 5 to 180 seconds, brand and assets to 0 to 100 and generation budget to 0 to 1,000 in this planner, anything outside is limited to that range and explained below.</p><p class="muted" id="clamp-note" aria-live="polite"></p></div>
 <div class="card span8"><h2>Results</h2><div class="kpis" id="kpis"></div>
-<h3 style="margin-top:20px">Score breakdown, units 0 to 100</h3><div id="chart"></div>
-<h3 style="margin-top:20px" data-i18n="recs">Recommendations</h3><ul id="recs"></ul>
+<h3 class="mt20">Score breakdown, units 0 to 100</h3><div id="chart"></div>
+<h3 class="mt20" data-i18n="recs">Recommendations</h3><ul id="recs"></ul>
 <div class="actions"><button class="btn primary" id="export" type="button" data-i18n="export">Export report</button><button class="btn" id="copy" type="button">Copy summary</button>
 <a class="btn" href="https://productbyronee.me" rel="noopener">Premium help, enquiry only</a></div></div>
-<div class="card span12"><h2>Detail table</h2><div style="overflow-x:auto"><table><thead><tr><th>Item</th><th>Value</th><th>Status</th><th>Next step</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="card span12"><h2>Detail table</h2><div class="table-scroll"><table><thead><tr><th>Item</th><th>Value</th><th>Status</th><th>Next step</th></tr></thead><tbody id="rows"></tbody></table></div></div>
 </section>
 <section id="atlas" class="card" aria-label="AI Concept Atlas">
 <h2 data-i18n="atlas">AI Concept Atlas</h2>
@@ -59,7 +59,7 @@
 <div class="card span6"><h2>Honest limits</h2><p>Free planning tool, not professional advice. Scores are decision aids from your inputs, verify important decisions with real data, evals and qualified experts. No payments in this app, premium help is enquiry-only.</p></div></section>
 </main>
 <dialog id="concept" aria-label="Concept detail"><div id="concept-body"></div>
-<form method="dialog"><button class="btn primary" style="margin-top:16px">Close</button></form></dialog>
+<form method="dialog"><button class="btn primary mt16">Close</button></form></dialog>
 <footer><div class="wrap">© Ronee Medhi · <a href="https://productbyronee.me/">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi/">LinkedIn</a></div></footer>
 <script type="module" src="src/app.js"></script>
 <script type="module" src="src/archetype.js"></script>
